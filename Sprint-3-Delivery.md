@@ -10,12 +10,6 @@ In large this includes, but is not limited to:
 - Tidying up any final remarks that we discover on the WIO terminal side of things. Since we have implemented the main functionality that we initially desired, no new major features will be added.
 - Making sure all documentation is up to date (readme, wiki, etc) and creating needed or helpful diagrams.
 
-## Scope
-
-The list of the issues we worked on during Sprint 3 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/milestones/3)
-
-Any issue that was not crucial to complete and would have taken to much time, have been labeled ~"out-of-scope".
-
 ## Challenges and Lessons learned
 
 - **Testing:** We tried implementing unit tests for java, but we were not able too for multiple reasons. Mainly because we encountered a lot of issues when trying to run the tests. This could have been solved with time but as we started to reach the end of the project, we decided to scrap this.
