@@ -17,10 +17,6 @@ For Sprint 2 we have achieved all of our planned milestones mentioned in the pla
 - Being able to set maximum values.
 - GUI for both WIO and app.
 
-The list of the issues we worked on and fully completed during Sprint 2 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/milestones/2)
-<br>Additional requirements that we have started working on include the following: #51
-
-
 ## Challenges and Lessons learned
 
 - **Android studio:** We wanted to be able to store values locally on the android app for when maximum values were set but were unsure about how to tackle this since we are not experienced in android development. The easy solution was using the "Shared Preferences" interface which is an inbuilt library that is used to save simple values. Since we just wanted to save a couple of integers this was perfect for us.
