@@ -43,37 +43,37 @@ Note: for each user story there is also a similar srs requirement. However, the 
 - As a user, I want the Terminal to have a GUI that displays important information so that I can easily see the state of the room at any point. #50
 
 # Functional Requirements
-- The system shall count the number of people in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/1
+- The system shall count the number of people in the room. 
 
-- The system shall measure the temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/3
+- The system shall measure the temperature in the room. 
 
-- The system shall measure the humidity level in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/6
+- The system shall measure the humidity level in the room. 
 
-- The system shall measure the decibel level in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/11
+- The system shall measure the decibel level in the room.
 
-- The system shall display the current amount of people in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/8 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/9
+- The system shall display the current amount of people in the room. 
 
-- The system shall display the current temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/4
+- The system shall display the current temperature in the room.
 
-- The system shall display the humidity in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/18
+- The system shall display the humidity in the room. 
 
-- The system shall allow the user to set a maximum of people in the room https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/14
+- The system shall allow the user to set a maximum of people in the room.
 
-- The system shall give an alert if the maximum of people is exceeded https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/16 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/17
+- The system shall give an alert if the maximum of people is exceeded.
 
-- The system shall allow the user to set an acceptable range of temperatures https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/13
+- The system shall allow the user to set an acceptable range of temperatures.
 
-- The system shall give an alert if the temperature is above the acceptable https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/19
+- The system shall give an alert if the temperature is above the acceptable.
 
-- The system shall allow the user to set an acceptable level of humidity https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/12
+- The system shall allow the user to set an acceptable level of humidity. 
 
-- The system shall give an alert if the acceptable level of humidity is exceeded. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/7
+- The system shall give an alert if the acceptable level of humidity is exceeded. 
 
-- The system shall allow the user to set an acceptable level of loudness. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/15
+- The system shall allow the user to set an acceptable level of loudness. 
 
-- The system shall give an alert if the acceptable level of loudness is exceeded. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/5
+- The system shall give an alert if the acceptable level of loudness is exceeded.
 
-- The system shall give an alert if it loses connection. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/2 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/10
+- The system shall give an alert if it loses connection.
 
 # Constraints 
 
