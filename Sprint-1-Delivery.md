@@ -1,12 +1,3 @@
-## Scope 
-#### The list of the issues we worked on and fully completed during Sprint 1 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/milestones/1#tab-issues)
-
-#### Additional requirements that we have started working on include the following:
-[Issue 2](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/2)    
-[Issue 16](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/16)
-
-*These have been partially completed but will be finished in future Sprints.*
-
 ## Challenges and Lessons learned
 
 One of the main challenges we faced was **not knowing exactly what cables we needed to connect each component**. We overcame this by testing the terminal and the different sensors to get a better idea of how we are gonna structure our device.
