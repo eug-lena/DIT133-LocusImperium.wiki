@@ -5,6 +5,6 @@
 
 ##### Sprint Deliveries
 
-- [Sprint 1](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/wikis/Sprint-%231-Delivery)
-- [Sprint 2](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/wikis/Sprint-%232-Delivery)
-- [Sprint 3](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/wikis/Sprint-%233-Delivery)
+- [Sprint 1](Sprint-1-Delivery)
+- [Sprint 2](Sprint-1-Delivery)
+- [Sprint 3](Sprint-1-Delivery)
